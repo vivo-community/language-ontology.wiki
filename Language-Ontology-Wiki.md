@@ -6,7 +6,7 @@ The idea is to draft an ontology that:
 * represents language capabilities using the [Common European Framework of Reference for Languages (CEFR)](https://www.coe.int/en/web/common-european-framework-reference-languages)
 * uses [Basic Formal Ontology (BFO)](https://basic-formal-ontology.org/) as an upper level ontology
 * is based on [OBO Principles](http://www.obofoundry.org/principles/fp-000-summary.html)
-* uses the [Ontology Development Toolkit](https://github.com/INCATools/ontology-development-kit)
+* uses the [Ontology Development Kit (ODK)](https://github.com/INCATools/ontology-development-kit)
 * is [internationalized (i18n)](https://en.wikipedia.org/wiki/Internationalization_and_localization)
 * can be used as a module with other ontologies
 * is useful to the [VIVO Project](http://vivoweb.org)
@@ -40,9 +40,9 @@ The Language Ontology is based on the Basic Formal Ontology.  The Language Ontol
 
 The OBO Principles provides structure for ontology developers to create reusable, modular ontologies.
 
-## Ontology Development Toolkit
+## Ontology Development Kit
 
-The Language Ontology has been developed using the Ontology Toolkit, and the [OBO robot tool](http://robot.obolibrary.org/).
+The Language Ontology has been developed using the Ontology Kit, and the [OBO robot tool](http://robot.obolibrary.org/).
 
 The Ontology Development Toolkit codifies some best practices regarding the use of imports, templates, patterns, artifacts, verification, reporting, and human editing, and provides structure useful for the inclusion of the Language Ontology in the OBO Foundry.
 
