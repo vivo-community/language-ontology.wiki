@@ -1,0 +1,1 @@
+![development and build process](https://github.com/mconlon17/language-ontology/blob/master/src/images/Lang%20build%20process.png)
