@@ -48,7 +48,7 @@ The Ontology Development Toolkit codifies some best practices regarding the use 
 
 robot is a tool for processing ontologies and ontology fragments.  Language Ontology development, build, and release processes use robot.
 
-See [Language Ontology Development and Build Process] for additional detail regarding the use of ODK and robot.
+See [Language Ontology Development and Build Process](Language Ontology Development and Build Process.md) for additional detail regarding the use of ODK and robot.
 
 ## Internationalization
 
