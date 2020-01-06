@@ -20,7 +20,7 @@ The python elements of the build process must be run by hand for now.  These ele
 
 A build incorporating hand edits and the temporary files as shown in Figure 1 can be created using `src/ontology/build.sh` which merges the elements together and creates `lang.owl`.  Validations are run by the build process.
 
-### Hand-edit files
+### Hand-edit files (green)
 
 There are four files in the build process that can be hand-edited:
 
