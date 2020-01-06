@@ -1,1 +1,1 @@
-CC0.  [The VIVO Project](http://vivoweb.org) 2020
+[The VIVO Project](http://vivoweb.org) (2020) *Language Ontology*.  License [CC0](https://creativecommons.org/choose/zero/)
