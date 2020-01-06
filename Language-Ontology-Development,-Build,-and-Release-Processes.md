@@ -29,6 +29,13 @@ There are four files in the build process that can be hand-edited:
 1. `bfo_terms_complete.txt` is a simple text file of the IRIs of the terms from BFO that are to be included in `lang.owl`.  A `robot extract` is run manually to prepare `bfo_import.owl` which is used by `src/ontology/build.sh`
 1. `iso-639-header.tsv` is a template header file.  If this is edited, corresponding changes would be needed in `iso-639-template-generator.py` so that the resulting template file can be processed by `robot template`.
 
+### Registry authority and non-project files (yellow)
+
+There are three files in the build process that should not be edited:
+
+1. `mirror\bfo.owl` The BFO ontology.  This is used as a source to extract the terms needed by `lang.owl`
+1. `src\ontology\templates\iso-639-3.tab` This file is downloaded from the [ISO 639-3 registry authority](https://iso639-3.sil.org/). It contains the raw data for each Part 1, 2 and 3 language.
+1. `src\ontology\i18n\vocabularyiso639-2.ttl` This file is downloaded from the [ISO 639-2 registry authority] and contains translations of the labels of the Part 1 and Part 2 languages to French and German.
 
 ## Release process
 
