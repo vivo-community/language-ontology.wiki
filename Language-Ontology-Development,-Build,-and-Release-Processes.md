@@ -37,6 +37,15 @@ There are three files in the build process that should not be edited:
 1. `src\ontology\templates\iso-639-3.tab` This file is downloaded from the [ISO 639-3 registry authority](https://iso639-3.sil.org/). It contains the raw data for each Part 1, 2 and 3 language.
 1. `src\ontology\i18n\vocabularyiso639-2.ttl` This file is downloaded from the [ISO 639-2 registry authority] and contains translations of the labels of the Part 1 and Part 2 languages to French and German.
 
+### Temporary files (grey)
+
+There are four temporary files in the build process.  These are the outputs of utilities (python and robot) used to created files suitable for merge to `lang.owl` as part of the build process.  The build process for the Language Ontology is under development.  These files are useful to remain in the repository for now, as the `make` processes are not fully automated.
+
+1. `bfo_import.owl` manually created using a `robot extract` command
+1. `iso-639-template.tsv` created by the Makefile in `src\ontology\templates`, the result of running the python program `src/ontology/templates/iso-639-template-generator.py` A tsv file suitable for input to `robot template`
+1. `src\ontology\templates\terms.owl` The result of a robot template command.  This file contains all the language terms and their attributes and annotations.
+1. `src\ontology\i18n\iso-639-i18n.nt` A set of triples resulting from the python program `src\ontology\i18n\iso-639-i18n-generator.py` containing assertions of the labels of the Part 1 and Part 2 languages in French and German.
+
 ## Release process
 
 *Note: We haven't had a release yet*
