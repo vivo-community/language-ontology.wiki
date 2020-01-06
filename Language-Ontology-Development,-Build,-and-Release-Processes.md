@@ -14,7 +14,7 @@ The Language Ontology development process is evolving.  Here's what it might loo
 
 The figure below shows the files and processes that are used to create `lang.owl`.
 ![development and build process](https://github.com/mconlon17/language-ontology/blob/master/src/images/Lang%20build%20process.png)
-*Figure 1. Build processes for `lang.owl` Hand-edited files (green) are merged with temporary files (grey) resulting from the processing of registry authority and non-project files (yellow).*
+*Figure 1. Build processes for `lang.owl` Hand-edited files (green) are merged with temporary files (grey) resulting from the processing of registry authority and non-project files (yellow).  Executables (blue) use these files as inputs and outputs, resulting in `lang.owl` (purple)*
 
 The python elements of the build process must be run by hand for now.  These elements create temporary files which are used in the build process.
 
