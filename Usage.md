@@ -20,3 +20,10 @@ In triples, we would say:
      x has_disposition y
      y concretizes z
 
+# Languages of Works
+
+Works may be the outputs of processes.  In such cases we can represent the language of the work as an instance of Language (the english of Shakespeare is not the english of a translation of Tolstoy), and the work is the output of a process.  There may be many processes involved in the creation of a work, representing these is beyond the domain of the Language Ontology.  See Figure 2 below.
+
+![*Figure 2.  Asserting a person has a capability with respect to a language*](https://github.com/mconlon17/language-ontology/blob/master/src/images/Language%20in%20Work.png)
+
+
