@@ -12,3 +12,11 @@ The ontological assertions connecting a person to a capability with respect to a
 
 ![*Figure 1.  Asserting a person has a capability with respect to a language*](https://github.com/mconlon17/language-ontology/blob/master/src/images/Language%20Disposition.png)
 
+In triples, we would say:
+
+     x a Person
+     y a Language Capability
+     z a Language
+     x has_disposition y
+     y concretizes z
+
