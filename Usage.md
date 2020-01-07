@@ -26,4 +26,12 @@ Works are the outputs of processes.  In such cases we can represent the language
 
 ![*Figure 2.  Asserting a person has a capability with respect to a language*](https://github.com/mconlon17/language-ontology/blob/master/src/images/Language%20in%20Work.png)
 
+In triples:
+
+    x a Document
+    y a Process
+    z a Language
+    x output_of Process
+    Process has_participant Language
+
 
