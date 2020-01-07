@@ -15,7 +15,7 @@ The ontological assertions connecting a person to a capability with respect to a
 In triples, we would say:
 
      x a Person
-     y a Language Capability
+     y a Language_Capability
      z a Language
      x has_disposition y
      y concretizes z
