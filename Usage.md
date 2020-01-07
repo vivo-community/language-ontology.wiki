@@ -22,7 +22,7 @@ In triples, we would say:
 
 # Language Capabilities of Organizations
 
-Organizations may have dispositions that are Langauge Capabilities, just as people do.  In Figure 1, `foaf:Person` can be replaced with `foaf:Organization`.
+Organizations may have dispositions that are Language Capabilities, just as people do.  In Figure 1, `foaf:Person` can be replaced with `foaf:Organization`.
 
 # Languages of Works
 
@@ -37,5 +37,11 @@ In triples:
     z a Language
     x output_of Process
     Process has_participant Language
+
+## Notes
+
+1. The Language Ontology uses standard BFO object properties to make assertions regarding Languages. No new object properties are needed.
+1. By isolating the capability as a disposition, we can make assertions about the disposition -- the process by which a person learned language, and date times of such processes.
+1. Similarly, by isolating the language of a person, an organization, or a work, we can make assertions about the specific instance of the language, such as complexity of expression, and word usage.  These are beyond the scope of the Language Ontology, but are not precluded in future work.
 
 
