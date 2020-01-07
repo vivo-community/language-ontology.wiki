@@ -1,0 +1,14 @@
+The Language Ontology can be used to indicate the language capabilities of people and organizations, and the languages of works.
+
+# Language Capabilities of People
+
+We want to be able to assert "Jane speaks english" or "Mike speaks very little spanish."  There are three elements to such asstertions -- the person whose capability we are describing, the capability they have (proficient, basic, etc) and the language of the capability.  
+
+The capabilities of individuals to speak languages are "dispositions" in the Basic Formal Ontology.  The dispositions used in the Language Ontology are from the Common European Framework of Reference for Languages (CEFR).
+
+The languages are classes in the Language Ontology.  Individuals of these classes are the languages spoken by individuals.  The english Jane speaks is not the same entity as the language Mike speaks.  They are both individuals of the class English.
+
+The ontological assertions connecting a person to a capability with respect to a language are shown in figure 1 below.
+
+![*Figure 1.  Asserting a person has a capability with respect to a language*](https://github.com/mconlon17/language-ontology/blob/master/src/images/Language%20Disposition.png)
+
