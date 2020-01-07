@@ -1,6 +1,6 @@
 Our intent is to have all labels (`rdfs:label`) and definitions (`IAO_0000115`) appear in multiple languages.
 
-We use language tags on labels and definitions to indicate the language of the assertion.  A label or definiton may appear in any number of languages.
+We use language tags on labels and definitions to indicate the language of the assertion.  A label or definition may appear in any number of languages.
 
 We are always looking for people who might be able to help with the work of internationalization.
 
