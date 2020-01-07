@@ -64,7 +64,7 @@ Tightly focused ontologies, based on a common upper level ontology (BFO), develo
 
 ## Use in the VIVO Project
 
-The Language Ontology addresses an unmet need in the open representation of scholarship -- 1) to make assertions regarding the language capabilities of people and organizations; and 2) to make assertions regarding the languages used in scholarly works of all kinds.
+The Language Ontology addresses an unmet needs in the open representation of scholarship -- 1) to make assertions regarding the language capabilities of people and organizations; and 2) to make assertions regarding the languages used in scholarly works of all kinds.
 
 We hope the Language Ontology is useful to others in other settings.
 
