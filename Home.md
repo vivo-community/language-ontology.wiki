@@ -11,6 +11,7 @@ The idea is to draft an ontology that:
 * uses the [Ontology Development Kit (ODK)](https://github.com/INCATools/ontology-development-kit)
 * is [internationalized (i18n)](https://en.wikipedia.org/wiki/Internationalization_and_localization)
 * can be used as a module with other ontologies
+* has demonstrations for new users
 * is useful to the [VIVO Project](http://vivoweb.org)
 * is easily maintained
 
@@ -61,6 +62,10 @@ Labels and definitions in the Language Ontology should appear in multiple langua
 As users of ontologies and ontology technology for more than a decade, the VIVO Project has seen the need to develop ontologies that are tightly focused on their domain, and rely on other ontologies to define terms beyond their domain.
 
 Tightly focused ontologies, based on a common upper level ontology (BFO), developed according to common principles (the OBO Principles), and available and indexed in a findable place (the OBO Foundry) should result in "modularity" and reuse.
+
+## Demonstrations
+
+The demos folder at the top level contains sparql queries and their outputs showing various counts and lists made from the ontology.  These attempt to answer frequently asked questions about the ontology, and are automatically updated by the build and release processes.
 
 ## Use in the VIVO Project
 
