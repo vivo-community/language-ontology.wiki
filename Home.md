@@ -41,7 +41,7 @@ The Language Ontology is based on the Basic Formal Ontology.  The Language Ontol
 
 ## OBO Principles
 
-The OBO Principles provides structure for ontology developers to create reusable, modular ontologies.
+The OBO Principles provide structure for ontology developers to create reusable, modular ontologies.
 
 ## Ontology Development Kit
 
