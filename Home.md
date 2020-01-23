@@ -37,7 +37,7 @@ Other capability frameworks are not incompatible with the Language Ontology and 
 
 ## Basic Formal Ontology
 
-The Language Ontology is based on the Basic Formal Ontology.  The Language Ontology defines a Language as a Generic Dependent Continuant.  The languages of ISO 639 are represented as subclasses of Language.  The instances of languages as spoke by people or used in works are individuals.
+The Language Ontology is based on the Basic Formal Ontology.  The Language Ontology defines a Language as a Generic Dependent Continuant.  The languages of ISO 639 are represented as subclasses of Language.  The instances of languages as spoken by people or used in works are individuals.
 
 ## OBO Principles
 
