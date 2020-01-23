@@ -1,1 +1,1 @@
-[The VIVO Project](http://vivoweb.org) (2020) *[Language Ontology](https://github.com/vivo-project/language-ontology)*.  License [CC0](https://creativecommons.org/choose/zero/)
+[VIVO Project](http://vivoweb.org) (2020) *[Language Ontology](https://github.com/vivo-project/language-ontology)*.  License [CC0](https://creativecommons.org/choose/zero/)
