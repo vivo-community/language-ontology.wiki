@@ -51,11 +51,11 @@ The Ontology Development Toolkit codifies some best practices regarding the use 
 
 robot is a tool for processing ontologies and ontology fragments.  Language Ontology development, build, and release processes use robot.
 
-See [Language Ontology Development, Build, and Release Processes](https://github.com/mconlon17/language-ontology/wiki/Language-Ontology-Development,-Build,-and-Release-Processes) for additional detail regarding the use of ODK and robot.
+See [Language Ontology Development, Build, and Release Processes](https://github.com/vivo-community/language-ontology/wiki/Language-Ontology-Development,-Build,-and-Release-Processes) for additional detail regarding the use of ODK and robot.
 
 ## Internationalization
 
-Labels and definitions in the Language Ontology should appear in multiple languages.  We rely on the ISO 639 standard to provide labels for the languages in multiple languages.  Currently the ISO 639-3 registration provides only English labels for the languages that appear only in ISO 639 Part 3.  For Part 1 and 2, the Library of Congress serves as the registration authority and provides labels for the Part 1 and Part 2 languages in English, French, and German.  If additional language labels are provided by the registration authorities, we would expect to add them to the Language Ontology.  See [Internationalization](https://github.com/mconlon17/language-ontology/wiki/Internationalization) in this wiki for more details.
+Labels and definitions in the Language Ontology should appear in multiple languages.  We rely on the ISO 639 standard to provide labels for the languages in multiple languages.  Currently the ISO 639-3 registration provides only English labels for the languages that appear only in ISO 639 Part 3.  For Part 1 and 2, the Library of Congress serves as the registration authority and provides labels for the Part 1 and Part 2 languages in English, French, and German.  If additional language labels are provided by the registration authorities, we would expect to add them to the Language Ontology.  See [Internationalization](https://github.com/vivo-community/language-ontology/wiki/Internationalization) in this wiki for more details.
 
 ## Ontology Modules and Reuse
 
